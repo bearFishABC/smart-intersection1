@@ -1,1 +1,0 @@
-# smart-intersection1
